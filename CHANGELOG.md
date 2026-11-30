@@ -2,6 +2,18 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.2.6](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.5...v1.2.6) (2026-11-30)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update registry.ole-hartwig.eu/devops/ci-mirrors/rustfs docker tag to v1.0.7 ([a3a9751](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/a3a97512aebae96c46e8a62553f804c5f1d13cf5))
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.14 ([7d99eca](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/7d99eca25134f16af39d7cc9837e4531f387775f))
+* **deps:** update lefthook hook images ([f05cdb7](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/f05cdb7f4a07d937fa61dd5a3737a21fc00e4e21))
+* **deps:** update lefthook hook images ([73d020c](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/73d020cea1502516bf6954cf83db65b7a1a4d698))
+
 ## [1.2.5](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.4...v1.2.5) (2026-11-20)
 
 ### :repeat: Chores
