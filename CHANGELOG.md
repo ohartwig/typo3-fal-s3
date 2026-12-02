@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.2.7](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.6...v1.2.7) (2026-12-02)
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.15 ([64e9ea8](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/64e9ea803d74eb777525afcf55088a1fcfd33849))
+
 ## [1.2.6](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.5...v1.2.6) (2026-11-30)
 
 ### :repeat: Continuous Integrations
