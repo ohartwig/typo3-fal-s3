@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.2.8](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.7...v1.2.8) (2026-12-05)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.0 ([7ed452d](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/7ed452dc2448fd20437ebe7ca224c9d1da418aeb))
+
 ## [1.2.7](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.6...v1.2.7) (2026-12-02)
 
 ### :repeat: Chores
