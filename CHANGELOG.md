@@ -2,6 +2,15 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.2.9](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.8...v1.2.9) (2026-12-14)
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.16 ([7059a56](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/7059a56d39aa3f9ea4e4798f0ae4646f37d4aa22))
+* **deps:** update lefthook hook images ([653233e](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/653233e00c1fed1e90ff3d2e30a14d3eb0e98c66))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.77-8.5 ([122295c](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/122295c364104627a26445c2decdc73d6900f319))
+* **deps:** update lefthook hook images ([c8028c6](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/c8028c69011a0e889fec0e0fd82e685db0e3cd74))
+
 ## [1.2.8](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.7...v1.2.8) (2026-12-05)
 
 ### :repeat: Chores
