@@ -2,6 +2,18 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.2.10](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.9...v1.2.10) (2026-12-23)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([2d15ea3](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/2d15ea39630cb6dfda0ea11dbd48eb653f344da9))
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.1 ([e555821](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/e555821b800e778225de6baabae50b6c5891514e))
+* **deps:** update lefthook hook images ([7fbe1ab](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/7fbe1abeb55254779cb25ef10d951cd9acaff842))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.143-8.5 ([b4e6194](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/commit/b4e6194c74fcf038b006f22d2d172649fa7f565d))
+
 ## [1.2.9](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-fal-s3/compare/v1.2.8...v1.2.9) (2026-12-14)
 
 ### :repeat: Chores
